@@ -1,0 +1,8 @@
+train:
+  epochs: 50
+  lr: 0.0005
+  batch_size: 16
+  val_every_n_epoch: 2
+  scheduler:
+    name: cosine
+    min_lr: 0.00001

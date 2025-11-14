@@ -1,0 +1,7 @@
+defaults:
+  - train: train
+  - eval: eval
+  - paths: paths
+
+mode: "train"     # "train" or "eval"
+pretty_print: true

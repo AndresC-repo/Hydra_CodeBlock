@@ -1,0 +1,5 @@
+paths:
+  train_data: "/path/to/train_data"
+  eval_data: "/path/to/eval_data"
+  logs: "./logs"
+  checkpoints: "./checkpoints"
